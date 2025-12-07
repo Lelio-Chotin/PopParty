@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Watchroom</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div id="app">
+    <h3>Watchroom</h3>
+    <div id="controls">
+      <input id="name" placeholder="Ton pseudo" />
+      <div>
+        <button id="createBtn">Créer une room</button>
+        <input id="joinInput" placeholder="ID room" />
+        <button id="joinBtn">Rejoindre</button>
+      </div>
+      <div id="roomPanel" style="display:none;">
+        <div>Room : <span id="roomId"></span></div>
+        <button id="leaveBtn">Quitter</button>
+      </div>
+    </div>
+
+    <hr/>
+
+    <div id="chatPanel" style="display:none;">
+      <div id="chatLog" style="height:150px;overflow:auto;border:1px solid #ccc;padding:6px;"></div>
+      <input id="chatInput" placeholder="Message..." />
+      <button id="sendChat">Envoyer</button>
+      <div id="emotes">
+        <button class="emoteBtn">🔥</button>
+        <button class="emoteBtn">😂</button>
+        <button class="emoteBtn">👏</button>
+        <button class="emoteBtn">❤️</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
