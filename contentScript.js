@@ -1,7 +1,7 @@
 const PROD = true;  
 
 const SERVER_WS = PROD
-  ? "wss://watchparty-production-6808.up.railway.app/ws"
+  ? "wss://popparty-server-production.up.railway.app/ws"
   : "ws://localhost:3000/ws";
 
 let ws = null;

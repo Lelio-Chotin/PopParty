@@ -1,17 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
 body {
-  font-family: Arial, sans-serif;
+  font-family: "Outfit", sans-serif;
   width: 320px;
-  padding: 8px;
+  padding: 10px;
+}
+
+h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
 }
 
 #controls input {
-  margin: 4px 0;
   width: 100%;
+  margin: 4px 0;
+  padding: 10px 0;
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.1rem;
   box-sizing: border-box;
+  border: none;
+  border-bottom: solid 2px black;
 }
 
-#controls button {
-  margin-right: 6px;
+#controls input:focus {
+  outline: none;
+}
+
+button {
+  overflow: hidden;
+  margin: 1.5rem 0;
+  color: #646464;
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.1rem;
+  display: inline-block;
+  width: 49.5%;
+  border: solid 2px black;
+  padding: 4px 0;
+  background: none;
+  font-family: 'Outfit', sans-serif;
+  position: relative;
+  transition: all .2S ease-out;
+}
+
+button::after {
+  content: "";
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: black;
+  transform: translateY(100%);
+  transition: all .2S ease-out;
+  z-index: -2;
+}
+
+button:hover {
+  color: white;
+  cursor: pointer;
+}
+
+button:hover::after {
+  transform: translateY(0);
 }
 
 #emotes button {

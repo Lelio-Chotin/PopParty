@@ -1,7 +1,7 @@
 const PROD = true; 
 
 const SERVER_HTTP = PROD
-  ? "https://watchparty-production-6808.up.railway.app"
+  ? "https://popparty-server-production.up.railway.app"
   : "http://localhost:3000";
 
   

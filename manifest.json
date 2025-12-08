@@ -11,7 +11,7 @@
   ],
   "host_permissions": [
     "<all_urls>",
-    "https://watchparty-production-6808.up.railway.app/*"
+    "https://popparty-server-production.up.railway.app/*"
   ],
   "action": {
     "default_popup": "popup.html",

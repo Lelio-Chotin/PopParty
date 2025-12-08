@@ -2,26 +2,24 @@
 <html>
 <head>
   <meta charset="utf-8" />
-  <title>Watchroom</title>
+  <title>PopParty!</title>
   <link rel="stylesheet" href="popup.css" />
 </head>
 <body>
   <div id="app">
-    <h3>Watchroom</h3>
+    <h3>PopParty!</h3>
     <div id="controls">
-      <input id="name" placeholder="Ton pseudo" />
+      <input id="name" placeholder="Ton Pseudo" />
       <div>
-        <button id="createBtn">Créer une room</button>
-        <input id="joinInput" placeholder="ID room" />
+        <input id="joinInput" placeholder="ID de la Room" />
         <button id="joinBtn">Rejoindre</button>
+        <button id="createBtn">Créer</button>
       </div>
       <div id="roomPanel" style="display:none;">
-        <div>Room : <span id="roomId"></span></div>
+        <div>ID de la Room : <span id="roomId"></span></div>
         <button id="leaveBtn">Quitter</button>
       </div>
     </div>
-
-    <hr/>
 
     <div id="chatPanel" style="display:none;">
       <div id="chatLog" style="height:150px;overflow:auto;border:1px solid #ccc;padding:6px;"></div>
